@@ -1,8 +1,4 @@
-class HashTable:
-    def __init__(self, size):
-        self.size = size
-        self.table = [[] for _ in range(size)]
-        self.occupied = 0
+hashtable = HashTable(10) = 0
 
     def _hash(self, key):
         LETTERS = [
@@ -88,5 +84,12 @@ class HashTable:
 
             self.occupied = old_occupied
 
+    def show_table(self):
+        length = len(self.table);
+        for i in range(0, length):
+            print(f"{self.table[i]}")
+
 
 hashtable = HashTable(10)
+hashtable.insert("teste", "ok");
+hashtable.show_table()
